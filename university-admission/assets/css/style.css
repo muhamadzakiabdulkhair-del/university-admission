@@ -1,0 +1,72 @@
+body{
+    margin:0;
+    padding:0;
+    background:#f1f5f9;
+    font-family:'Poppins',sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    background:#0f172a;
+    min-height:100vh;
+    padding:25px 15px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar-link{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    padding:14px 18px;
+    border-radius:12px;
+    margin-bottom:10px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.sidebar-link:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.logout{
+    background:#dc2626;
+    color:white !important;
+    text-align:center;
+}
+
+.logout:hover{
+    background:#ef4444;
+}
+
+/* CONTENT */
+
+h2{
+    font-weight:700;
+    color:#0f172a;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.btn-dark{
+    border-radius:12px;
+    padding:12px 20px;
+}
+
+.table{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+}
